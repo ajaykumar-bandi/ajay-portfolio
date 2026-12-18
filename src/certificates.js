@@ -1,0 +1,108 @@
+export const certificates = [
+  {
+    title: "AI Fundamentals",
+    issuer: "IBM SkillsBuild",
+    file: "AIFundamentalsFoundationsforUnderstandingAI_Badge20260725-21-1pkz0o.pdf",
+    category: "Artificial Intelligence",
+  },
+  {
+    title: "Language and Vision in AI",
+    issuer: "IBM SkillsBuild",
+    file: "AIFundamentalsLanguageandVisioninAI_Badge20260725-21-w825wl.pdf",
+    category: "Artificial Intelligence",
+  },
+  {
+    title: "AI Literacy",
+    issuer: "IBM SkillsBuild",
+    file: "AILiteracy_Badge20260725-21-wj20hd.pdf",
+    category: "Artificial Intelligence",
+  },
+  {
+    title: "Generative AI",
+    issuer: "IBM SkillsBuild",
+    file: "GettingStartedwithGenerativeAI_Badge20260725-21-mtjdtv.pdf",
+    category: "Artificial Intelligence",
+  },
+  {
+    title: "Learn Java",
+    issuer: "CodeChef",
+    file: "ajay_kumar_08-Learn Java.pdf",
+    category: "Programming",
+  },
+  {
+    title: "Learn Python Programming",
+    issuer: "CodeChef",
+    file: "ajay_kumar_08-Learn Python Programming.pdf",
+    category: "Programming",
+  },
+  {
+    title: "Learn SQL",
+    issuer: "CodeChef",
+    file: "ajay_kumar_08-Learn SQL.pdf",
+    category: "Database",
+  },
+  {
+    title: "Practice Java",
+    issuer: "CodeChef",
+    file: "ajay_kumar_08-Practice Java.pdf",
+    category: "Programming",
+  },
+  {
+    title: "Getting Started with AI",
+    issuer: "AI Training",
+    file: "getting started with ai.pdf",
+    category: "Artificial Intelligence",
+  },
+  {
+    title: "Cyber Security",
+    issuer: "Cyber Security",
+    file: "getting strated with cyber security.pdf",
+    category: "Cyber Security",
+  },
+  {
+    title: "Exploratory Data Analysis",
+    issuer: "Data Analytics",
+    file: "exploratory data analysis.pdf",
+    category: "Data Analytics",
+  },
+  {
+    title: "Project Management Fundamentals",
+    issuer: "Project Management",
+    file: "project fundamentals.pdf",
+    category: "Professional Skills",
+  },
+  {
+    title: "Cisco Modern AI",
+    issuer: "Cisco",
+    file: "cisco-modern ai.pdf",
+    category: "Artificial Intelligence",
+  },
+  {
+    title: "Gradify tech",
+    issuer: "Webinar",
+    file: "Participation Certificate B. AJAY KUMAR .pdf",
+    category: "Participation",
+  },
+  {
+    title: "Masquerade Hackathon",
+    issuer: "Hackathon",
+    file: "masquareade hackathon.jpeg",
+    image: true,
+    category: "Hackathon",
+  },
+  {
+    title: "Intellipaat Certificate",
+    issuer: "Intellipaat",
+    file: "intellipat.jpeg",
+    image: true,
+    category: "Achievement",
+  },
+  {
+    title: "Venture Capital",
+    issuer: "Venture Capital",
+    file: "venture capital.png",
+    image: true,
+    category: "Achievement",
+  },
+];
+

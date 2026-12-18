@@ -1,0 +1,48 @@
+/* Cinematic portfolio — global scene, motion choreography, 3D card lighting */
+.cinematic-portfolio{isolation:isolate}
+.cinematic-portfolio main,.cinematic-portfolio footer{position:relative;z-index:1}
+.cinematic-portfolio header,.cinematic-portfolio>nav{z-index:100}
+.cinematic-world{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.74;background:radial-gradient(ellipse at 78% 30%,#0e405b44,transparent 58%)}
+.cinematic-world>div:last-child:not(.cinematic-grid){position:absolute!important;inset:0}
+.cinematic-world canvas{pointer-events:none!important}
+.cinematic-nebula{position:absolute;inset:-25%;background:radial-gradient(ellipse at 25% 25%,#18cde225,transparent 38%),radial-gradient(ellipse at 75% 70%,#6655e12a,transparent 38%);animation:cinematic-nebula 19s ease-in-out infinite alternate;will-change:transform}
+.cinematic-grid{position:absolute;inset:0;background-image:linear-gradient(#64e6ef0b 1px,transparent 1px),linear-gradient(90deg,#64e6ef0b 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse at 50% 70%,black,transparent 70%)}
+@keyframes cinematic-nebula{to{transform:translate3d(6%,5%,0) rotate(9deg)}}
+.cinematic-progress{height:3px;position:fixed;top:0;left:0;right:0;background:linear-gradient(90deg,#22d3ee,#a78bfa);box-shadow:0 0 14px #22d3ee99;transform-origin:left;z-index:120;pointer-events:none}
+.cinematic-portfolio :is(.hero-section,.hero,.content-section,.section,.certificates-showcase){background-color:transparent!important}
+.cinematic-portfolio :is(.skills-section,.certificates-section,.certificates-showcase){background:linear-gradient(180deg,#081323b0,#06091465)!important}
+.cinematic-portfolio .section-heading h2,.cinematic-portfolio .certificate-heading h2{letter-spacing:-.04em}
+.cinematic-portfolio .hero-content,.cinematic-portfolio .hero-copy{animation:none}
+.cinematic-portfolio .hero-title,.cinematic-portfolio .hero h1{filter:drop-shadow(0 0 28px #22d3ee15)}
+.cinematic-hero-in{animation:cinematic-hero-entry .95s cubic-bezier(.16,1,.3,1) both!important;animation-delay:var(--reveal-delay,0ms)!important}
+@keyframes cinematic-hero-entry{from{opacity:.15;translate:0 36px;filter:blur(7px)}to{opacity:1;translate:0 0;filter:blur(0)}}
+.cinematic-reveal{animation:cinematic-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--reveal-delay,0ms)}
+@keyframes cinematic-rise{from{opacity:.16;translate:0 44px;scale:.965}to{opacity:1;translate:0 0;scale:1}}
+.cinematic-portfolio .desktop-nav,.cinematic-portfolio .nav-dock{padding:6px 10px;border-radius:40px;border:1px solid #4d7e903d;background:#0c1928a8;backdrop-filter:blur(18px);gap:5px}
+.cinematic-portfolio .desktop-nav a{padding:8px 14px;border-radius:30px;transition:background .25s,color .25s}
+.cinematic-portfolio [data-cinematic-current]{color:#9ffaff!important;background:#22d3ee1c;border-radius:30px}
+.cinematic-portfolio .desktop-nav [data-cinematic-current]::after{width:45%;left:27.5%;bottom:2px;background:#67e8f9}
+.cinematic-dock{position:fixed;right:18px;top:50%;translate:0 -50%;display:flex;flex-direction:column;gap:10px;z-index:90;background:#08111bc9;backdrop-filter:blur(12px);padding:12px 9px;border:1px solid #46677888;border-radius:24px}
+.cinematic-dock a{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%}
+.cinematic-dock a>span:first-child{width:7px;height:7px;border-radius:50%;background:#768caa;transition:scale .3s,background .3s}
+.cinematic-dock a[aria-current]>span:first-child{scale:1.6;background:#65eafa;box-shadow:0 0 14px #65eafa}
+.cinematic-dock-name{position:absolute;right:35px;white-space:nowrap;color:white;background:#122233;border:1px solid #37566b;border-radius:6px;padding:5px 9px;font-size:11px;opacity:0;pointer-events:none;transition:opacity .2s}
+.cinematic-dock a:hover .cinematic-dock-name,.cinematic-dock a:focus-visible .cinematic-dock-name{opacity:1}
+.cinematic-switch{position:fixed;right:20px;bottom:20px;z-index:90;padding:9px 14px;border-radius:30px;border:1px solid #4e7185;color:#d9f5fa;background:#0a1728e8;font:600 12px system-ui;cursor:pointer}
+.cinematic-tilt{--tilt-x:0deg;--tilt-y:0deg;--light-x:50%;--light-y:50%;position:relative;transform-style:preserve-3d;transition:transform .22s cubic-bezier(.2,.8,.2,1),border-color .25s,box-shadow .25s}
+@media(hover:hover) and (pointer:fine){
+ .cinematic-portfolio:not(.cinematic-paused) .cinematic-tilt:hover{transform:perspective(900px) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)) translateY(-8px);border-color:#65eafa!important;box-shadow:0 18px 42px #0006,0 0 28px #22d3ee22}
+ .cinematic-tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(circle at var(--light-x) var(--light-y),#67e8f91c,transparent 55%);opacity:0;transition:opacity .2s}
+ .cinematic-tilt:hover::after{opacity:1}
+ .cinematic-portfolio :is(.primary-button,.secondary-button,.btn,.certificate-view,.certificate-download):hover{translate:0 -3px;box-shadow:0 0 25px #22d3ee25}
+}
+.cinematic-portfolio :is(.project-symbol,.skill-symbol,.skill-icon){transition:rotate .35s,scale .35s}
+.cinematic-tilt:hover :is(.project-symbol,.skill-symbol,.skill-icon){rotate:-7deg;scale:1.1}
+.cinematic-portfolio :is(.certificate-image,.cert-preview img){transition:scale .55s cubic-bezier(.2,.8,.2,1)}
+.cinematic-portfolio :is(.certificate-card,.cert-card):hover :is(.certificate-image,.cert-preview img){scale:1.05}
+.cinematic-portfolio .contact-form:focus-within{border-color:#22d3ee87;box-shadow:0 0 42px #22d3ee0f}
+.cinematic-paused .cinematic-nebula,.cinematic-paused .cinematic-hero-in,.cinematic-paused .cinematic-reveal{animation:none!important}
+.cinematic-paused :is(.portrait-frame,.floating-tag,.profile-float){animation:none!important}
+@media(max-width:1100px){.cinematic-dock{display:none}.cinematic-portfolio .desktop-nav a{padding:7px 9px}}
+@media(max-width:720px){.cinematic-world{opacity:.48}.cinematic-switch{right:12px;bottom:12px;font-size:11px}.cinematic-portfolio .desktop-nav,.cinematic-portfolio .nav-dock{display:none}.cinematic-world .cinematic-grid{background-size:50px 50px}}
+@media(prefers-reduced-motion:reduce){.cinematic-world>*{animation:none!important}.cinematic-reveal,.cinematic-hero-in{animation:none!important}.cinematic-tilt,.cinematic-tilt:hover{transform:none!important;transition:none!important}.cinematic-portfolio *{scroll-behavior:auto!important}}

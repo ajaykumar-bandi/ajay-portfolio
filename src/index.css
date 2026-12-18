@@ -1,17 +1,10 @@
 @import "tailwindcss";
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: #050510;
-  color: white;
-  font-family: Arial, sans-serif;
-}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:#050a0f;color:#edf5f7;font-family:Inter,"Segoe UI",Arial,sans-serif;overflow-x:hidden}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid #6debf0;outline-offset:4px}
+::selection{background:#70eff0;color:#08111b}
